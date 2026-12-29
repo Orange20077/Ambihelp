@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">AmbiHelp</string>
+    <string name="booking_title">AmbiHelp</string>
+    <string name="booking_subtitle">Emergency ambulance booking</string>
+    <string name="patient_pickup_location">Patient Pickup Location</string>
+    <string name="destination_hospital">Destination Hospital</string>
+    <string name="find_ambulances">Find Ambulances</string>
+    <string name="enter_both_locations">Enter a pickup location and a destination hospital</string>
+    <string name="nearby_ambulances">Nearby free ambulances</string>
+    <string name="bls_title">Basic Life Support</string>
+    <string name="bls_equipment">First Aid &amp; Stretcher</string>
+    <string name="bls_arrival">4 mins away</string>
+    <string name="icu_title">Oxygen / ICU Ambulance</string>
+    <string name="icu_equipment">Ventilator &amp; Oxygen</string>
+    <string name="icu_arrival">6 mins away</string>
+    <string name="cardiac_title">Cardiac Life Support</string>
+    <string name="cardiac_equipment">Defibrillator &amp; Paramedic</string>
+    <string name="cardiac_arrival">8 mins away</string>
+    <string name="dispatch_ambulance">Dispatch Free Emergency Ambulance</string>
+    <string name="select_ambulance">Select an ambulance first</string>
+    <string name="ambulance_dispatched">Dispatching your %1$s ambulance</string>
+</resources>

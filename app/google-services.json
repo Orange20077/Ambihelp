@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "860989424250",
+    "project_id": "ambihelp-e151e",
+    "storage_bucket": "ambihelp-e151e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:860989424250:android:c5d0aefdf48d3c9ec131c3",
+        "android_client_info": {
+          "package_name": "com.example.ambihelp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBA-LJQ14IO7NkuIVWjF5M8q5qSr4VyvvQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
